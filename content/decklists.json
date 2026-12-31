@@ -3016,7 +3016,7 @@
     "t": "Effect"
    },
    {
-    "q": 2,
+    "q": 3,
     "n": "Fallen of Albaz",
     "t": "Effect"
    },
@@ -3071,15 +3071,19 @@
     "q": 3,
     "n": "Angelechy Opposition",
     "t": "Normal Spell"
-   }
-  ],
-  "traps": [
+   },
    {
-    "q": 3,
-    "n": "Evenly Matched",
-    "t": "Normal Trap"
+    "q": 1,
+    "n": "Gordian Slicer",
+    "t": "Normal Spell"
+   },
+   {
+    "q": 1,
+    "n": "Forbidden Droplet",
+    "t": "Quick-Play Spell"
    }
   ],
+  "traps": [],
   "extra": [
    {
     "q": 1,

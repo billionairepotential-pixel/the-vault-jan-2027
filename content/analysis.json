@@ -404,19 +404,19 @@
       "int": 7.5,
       "meta": 7.5,
       "diff": 8,
-      "overall": 7.45,
+      "overall": 7.43,
       "rank": 11,
       "tier": "B",
-      "verdict": "Three independent engines (Radiant Typhoon, Angelechy and Albaz Fusion), and the most going-second breakers of the Angelechy pair.",
-      "edge": "Angelechy won YCS Orlando on November 7 and took 10 of its 32 top-cut spots, and a Radiant Typhoon deck made that top 8.",
-      "risk": "Only 12 one-card starters (85.1%), Meghala's WIND-only lock blocks every Angelechy and Fusion play (and Lava Golem) that turn, and its new breakers aren't Quick-Plays, so they don't trigger Fonix.",
+      "verdict": "Three independent engines (Radiant Typhoon, Angelechy and Albaz Fusion) with seven going-second breakers that ask nothing of the Battle Phase.",
+      "edge": "Angelechy won YCS Orlando on November 7 and took 10 of its 32 top-cut spots, and a Radiant Typhoon deck made that top 8. Three Fallen of Albaz take it to 13 one-card starters (87.7%).",
+      "risk": "Meghala's WIND-only lock blocks every Angelechy and Fusion play (and Lava Golem) that turn, Gordian Slicer and Lava Golem aren't Quick-Plays, so they don't trigger Fonix, and with Evenly Matched gone no single card resets a whole field.",
       "nat": [
         "Day 2 contender",
-        "It shares the format's best engine and has 8 breakers going second. A purer Angelechy list would still be favored over this hybrid."
+        "It shares the format's best engine and has 7 breakers going second. A purer Angelechy list would still be favored over this hybrid."
       ],
       "reg": [
         "Top 8 contender",
-        "Its going-second suite (3 Evenly Matched, 2 Super Poly, 2 Nibiru, Lava Golem) handles regional end boards well."
+        "Its going-second suite (2 Super Poly, 2 Nibiru, Lava Golem, Gordian Slicer, Forbidden Droplet) handles regional end boards well."
       ],
       "loc": [
         "Favorite to win",
@@ -445,14 +445,16 @@
           "Nibiru, the Primal Being",
           "Ash Blossom & Joyous Spring",
           "Super Polymerization",
-          "Evenly Matched",
-          "Lava Golem"
+          "Lava Golem",
+          "Gordian Slicer",
+          "Forbidden Droplet"
         ],
         "breakers": [
           "Nibiru, the Primal Being",
           "Super Polymerization",
-          "Evenly Matched",
-          "Lava Golem"
+          "Lava Golem",
+          "Gordian Slicer",
+          "Forbidden Droplet"
         ]
       },
       "anchorNotes": {

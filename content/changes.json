@@ -17,9 +17,10 @@
   }
  ],
  "assessment": [
-  "January is a four-deck update: Kashtira Maliss, Horus Mitsurugi, Primite Blue-Eyes and 8 Axis. The other 17 decks carry over from the December edition as they were, and no Extra Deck changes.",
-  "Three of the four had the same gap: a strong going-first board but only two board breakers for going second. Kashtira Maliss, Horus Mitsurugi and Primite Blue-Eyes each add two Evenly Matched, which takes them from two breakers to four. All three cut Droll & Lock Bird. Maliss also cuts a Ghost Ogre, Primite its only Ghost Ogre, and Horus Mitsurugi Great Purification.",
-  "8 Axis had the opposite problem: excellent going second, the weakest going first in the collection. Terraforming and Set Rotation replace Allure of Darkness and one Alpha, the Master of Beasts. Each finds Walls of the Imperial Tomb or Pressured Planet Wraitsoth, which takes it from 10 to 12 starters."
+  "January is a five-deck update: Kashtira Maliss, Horus Mitsurugi, Primite Blue-Eyes, 8 Axis and Radiant Typhoon Angelechy. The other 16 decks carry over from the December edition as they were, and no Extra Deck changes.",
+  "Three of the five had the same gap: a strong going-first board but only two board breakers for going second. Kashtira Maliss, Horus Mitsurugi and Primite Blue-Eyes each add two Evenly Matched, which takes them from two breakers to four. All three cut Droll & Lock Bird. Maliss also cuts a Ghost Ogre, Primite its only Ghost Ogre, and Horus Mitsurugi Great Purification.",
+  "8 Axis had the opposite problem: excellent going second, the weakest going first in the collection. Terraforming and Set Rotation replace Allure of Darkness and one Alpha, the Master of Beasts. Each finds Walls of the Imperial Tomb or Pressured Planet Wraitsoth, which takes it from 10 to 12 starters.",
+  "Radiant Typhoon Angelechy went the other way and traded its three Evenly Matched for consistency: a third Fallen of Albaz makes 13 one-card starters, and Gordian Slicer and Forbidden Droplet keep seven board breakers. It opens a starter 87.7% of the time, up from 85.1%, and sees a breaker 71.1% of the time going second, down from 76.4%."
  ],
  "rankNote": "Both editions use the same scoring model and the same written ratings, so these changes come from the lists alone.",
  "watch": "What to watch: a strong going-second hand (a play, a breaker and two or more interaction cards) now shows up in 41.7% of Maliss hands, 40.4% of Horus hands and 40.5% of Primite hands, up from about 24% each. The price is going first, where Evenly Matched does nothing: opening a play plus interaction that works going first drops from 87.7% to 82.8% for Maliss, 86.0% to 80.2% for Horus and 80.7% to 72.9% for Primite. 8 Axis builds its full board through the opponent's hand traps 73.0% of the time, up from 64.3%.",
@@ -154,6 +155,42 @@
     "ideal5": 83.0,
     "int6": 90.2,
     "breaker6": 84.5
+   }
+  },
+  {
+   "slug": "radiant-typhoon",
+   "summary": "A third Fallen of Albaz, Gordian Slicer and Forbidden Droplet replace three Evenly Matched. Starters go from 12 to 13 and board breakers from 8 to 7. Forbidden Droplet is a Quick-Play, so it also triggers Fonix; the Extra Deck is unchanged.",
+   "in": [
+    [
+     "Fallen of Albaz",
+     1
+    ],
+    [
+     "Gordian Slicer",
+     1
+    ],
+    [
+     "Forbidden Droplet",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "Evenly Matched",
+     3
+    ]
+   ],
+   "oldRank": 11,
+   "oldOverall": 7.45,
+   "oldOdds": {
+    "S": 12,
+    "I": 10,
+    "B": 8,
+    "brick5": 0.6,
+    "starter5": 85.1,
+    "ideal5": 77.7,
+    "int6": 84.5,
+    "breaker6": 76.4
    }
   }
  ]
