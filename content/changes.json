@@ -1,0 +1,160 @@
+{
+ "from": "December 2026",
+ "to": "January 2027",
+ "fromUrl": "https://billionairepotential-pixel.github.io/the-vault-dec-2026/",
+ "previous": [
+  {
+   "label": "December 2026",
+   "url": "https://billionairepotential-pixel.github.io/the-vault-dec-2026/"
+  },
+  {
+   "label": "November 2026",
+   "url": "https://billionairepotential-pixel.github.io/the-vault-nov-2026/"
+  },
+  {
+   "label": "October 2026",
+   "url": "https://billionairepotential-pixel.github.io/the-vault/"
+  }
+ ],
+ "assessment": [
+  "January is a four-deck update: Kashtira Maliss, Horus Mitsurugi, Primite Blue-Eyes and 8 Axis. The other 17 decks carry over from the December edition as they were, and no Extra Deck changes.",
+  "Three of the four had the same gap: a strong going-first board but only two board breakers for going second. Kashtira Maliss, Horus Mitsurugi and Primite Blue-Eyes each add two Evenly Matched, which takes them from two breakers to four. All three cut Droll & Lock Bird. Maliss also cuts a Ghost Ogre, Primite its only Ghost Ogre, and Horus Mitsurugi Great Purification.",
+  "8 Axis had the opposite problem: excellent going second, the weakest going first in the collection. A third Walls of the Imperial Tomb and a third Kashtira Fenrir replace Allure of Darkness and one Alpha, the Master of Beasts, taking it from 10 to 12 starters."
+ ],
+ "rankNote": "Both editions use the same scoring model and the same written ratings, so these changes come from the lists alone.",
+ "watch": "What to watch: a strong going-second hand (a play, a breaker and two or more interaction cards) now shows up in 41.7% of Maliss hands, 40.4% of Horus hands and 40.5% of Primite hands, up from about 24% each. The price is going first, where Evenly Matched does nothing: opening a play plus interaction that works going first drops from 87.7% to 82.8% for Maliss, 86.0% to 80.2% for Horus and 80.7% to 72.9% for Primite. 8 Axis builds its full board through the opponent's hand traps 73.0% of the time, up from 64.3%.",
+ "decks": [
+  {
+   "slug": "kashtira-maliss",
+   "summary": "Two Evenly Matched replace Droll & Lock Bird and one Ghost Ogre. Board breakers go from 2 to 4; the engines and Extra Deck are unchanged.",
+   "in": [
+    [
+     "Evenly Matched",
+     2
+    ]
+   ],
+   "out": [
+    [
+     "Droll & Lock Bird",
+     1
+    ],
+    [
+     "Ghost Ogre & Snow Rabbit",
+     1
+    ]
+   ],
+   "oldRank": 11,
+   "oldOverall": 7.4,
+   "oldOdds": {
+    "S": 13,
+    "I": 14,
+    "B": 2,
+    "brick5": 2.3,
+    "starter5": 87.7,
+    "ideal5": 87.7,
+    "int6": 94.0,
+    "breaker6": 28.1
+   }
+  },
+  {
+   "slug": "horus-mitsurugi",
+   "summary": "Two Evenly Matched replace Droll & Lock Bird and Mitsurugi Great Purification. Board breakers go from 2 to 4 and interaction stays at 13. The Set card in the Ritual line is now a second Mitsurugi Prayers, which can Tribute Murakumo on their turn to wipe their monsters.",
+   "in": [
+    [
+     "Evenly Matched",
+     2
+    ]
+   ],
+   "out": [
+    [
+     "Droll & Lock Bird",
+     1
+    ],
+    [
+     "Mitsurugi Great Purification",
+     1
+    ]
+   ],
+   "oldRank": 13,
+   "oldOverall": 7.13,
+   "oldOdds": {
+    "S": 13,
+    "I": 13,
+    "B": 2,
+    "brick5": 1.7,
+    "starter5": 87.7,
+    "ideal5": 86.0,
+    "int6": 92.3,
+    "breaker6": 28.1
+   }
+  },
+  {
+   "slug": "primite-blue-eyes",
+   "summary": "Two Evenly Matched replace Droll & Lock Bird and Ghost Ogre. Board breakers go from 2 to 4; hand traps drop from 8 to 6.",
+   "in": [
+    [
+     "Evenly Matched",
+     2
+    ]
+   ],
+   "out": [
+    [
+     "Droll & Lock Bird",
+     1
+    ],
+    [
+     "Ghost Ogre & Snow Rabbit",
+     1
+    ]
+   ],
+   "oldRank": 19,
+   "oldOverall": 6.96,
+   "oldOdds": {
+    "S": 17,
+    "I": 13,
+    "B": 2,
+    "brick5": 1.3,
+    "starter5": 94.9,
+    "ideal5": 86.4,
+    "int6": 92.3,
+    "breaker6": 28.1
+   }
+  },
+  {
+   "slug": "8-axis",
+   "summary": "A third Walls of the Imperial Tomb and a third Kashtira Fenrir replace Allure of Darkness and one Alpha. Starters go from 10 to 12 (78.3% to 85.1% to open one); the ten board breakers stay.",
+   "in": [
+    [
+     "Walls of the Imperial Tomb",
+     1
+    ],
+    [
+     "Kashtira Fenrir",
+     1
+    ]
+   ],
+   "out": [
+    [
+     "Allure of Darkness",
+     1
+    ],
+    [
+     "Alpha, the Master of Beasts",
+     1
+    ]
+   ],
+   "oldRank": 21,
+   "oldOverall": 6.87,
+   "oldOdds": {
+    "S": 10,
+    "I": 12,
+    "B": 10,
+    "brick5": 2.0,
+    "starter5": 78.3,
+    "ideal5": 83.0,
+    "int6": 90.2,
+    "breaker6": 84.5
+   }
+  }
+ ]
+}

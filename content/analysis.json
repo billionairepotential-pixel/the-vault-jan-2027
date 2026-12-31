@@ -1,0 +1,1616 @@
+{
+  "model": {
+    "weights": {
+      "cons": 0.14,
+      "ceil": 0.12,
+      "floor": 0.12,
+      "g1": 0.17,
+      "g2": 0.17,
+      "res": 0.1,
+      "int": 0.12,
+      "meta": 0.06
+    },
+    "versatility": 0.1,
+    "reference": {
+      "cons": [
+        7.6333,
+        0.5702
+      ],
+      "ceil": [
+        8.2857,
+        0.589
+      ],
+      "floor": [
+        6.881,
+        0.6709
+      ],
+      "g1": [
+        7.9281,
+        0.5435
+      ],
+      "g2": [
+        7.5948,
+        0.7518
+      ],
+      "res": [
+        6.9524,
+        0.6344
+      ],
+      "int": [
+        7.8379,
+        0.6827
+      ],
+      "meta": [
+        5.3619,
+        1.0719
+      ]
+    },
+    "center": 7.4098,
+    "spread": 0.7343,
+    "note": "reference = December 2026 averages and spreads (frozen 2026-12-08); center/spread keep the December 2026 average score and spread the same as under the old weighted average. The written int rating covers board and engine interaction only (hand interaction is the hand test)."
+  },
+  "rank": [
+    "scareclaw-kashtira",
+    "branded-dracotail",
+    "gren-maju",
+    "metalmorph-fiendsmith",
+    "white-forest",
+    "tenpai-wyrm",
+    "runick-typhoon",
+    "kashtira-maliss",
+    "spright",
+    "dinomorphia-ryzeal",
+    "radiant-typhoon",
+    "horus-mitsurugi",
+    "swordsoul-tenyi",
+    "synchron",
+    "primite-blue-eyes",
+    "earthbound-resonator",
+    "ignister",
+    "8-axis",
+    "ryu-ge-mitsurugi",
+    "lunalight",
+    "blackwing-angelechy"
+  ],
+  "decks": {
+    "scareclaw-kashtira": {
+      "cons": 8.5,
+      "ceil": 8.0,
+      "floor": 8.0,
+      "g1": 8.2,
+      "g2": 8.8,
+      "res": 8.0,
+      "int": 8.5,
+      "meta": 5.5,
+      "diff": 7,
+      "overall": 8.11,
+      "rank": 1,
+      "tier": "A",
+      "verdict": "The most complete deck in the collection: two opening engines, deep interaction (17 pieces), and an OTK going second. Super Polymerization into Four Heavenly Dragons now removes two monsters for one card.",
+      "edge": "21 one-card starters (98.2% to open one, 1.7% brick rate), 17 interaction pieces and 6 board breakers; it's 93.2% to open both a play and interaction. Super Polymerization into Four Heavenly Dragons chains into Starving Venom, and it works going first from two of its own DARK Scareclaws.",
+      "risk": "Scareclaw's zone-placement rules make the first Summon fragile, Tri-Heart's Scareclaw-only lock punishes wrong sequencing, and Scareclaw Arrival is Reichheart's only search target.",
+      "nat": [
+        "Day 2 contender",
+        "Strong on both sides of the die roll, which is what survives 9+ rounds. The ceiling is lower than the format's top Angelechy and Elfnote boards, so a top cut needs good pairings."
+      ],
+      "reg": [
+        "Top 8 contender",
+        "Regional fields have fewer fully optimized meta builds, and Super Polymerization ×3 plus Kashtira banishes answer most of what shows up."
+      ],
+      "loc": [
+        "Favorite to win",
+        "Low brick risk and deep interaction make it the safest deck to bring to an unknown room."
+      ],
+      "roles": {
+        "starters": [
+          "Scareclaw Acro",
+          "Scareclaw Belone",
+          "Scareclaw Astra",
+          "Scareclaw Reichheart",
+          "Visas Starfrost",
+          "Primitive Planet Reichphobia",
+          "Pressured Planet Wraitsoth",
+          "Terraforming",
+          "Reinforcement of the Army",
+          "Kashtira Fenrir",
+          "Kashtira Unicorn",
+          "Kashtira Birth"
+        ],
+        "pieces": [
+          "Scareclaw Kashtira",
+          "Scareclaw Arrival"
+        ],
+        "interaction": [
+          "Effect Veiler",
+          "Ash Blossom & Joyous Spring",
+          "Nibiru, the Primal Being",
+          "Droll & Lock Bird",
+          "Ghost Ogre & Snow Rabbit",
+          "Super Polymerization",
+          "Infinite Impermanence",
+          "Harpie's Feather Duster"
+        ],
+        "breakers": [
+          "Harpie's Feather Duster",
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "branded-dracotail": {
+      "cons": 8.5,
+      "ceil": 9.0,
+      "floor": 7.0,
+      "g1": 9.0,
+      "g2": 7.5,
+      "res": 7.0,
+      "int": 8.0,
+      "meta": 7.0,
+      "diff": 8,
+      "overall": 8.03,
+      "rank": 2,
+      "tier": "A",
+      "verdict": "The best mix of ceiling and consistency in the collection (9.0 and 8.5). Two Fusion engines rarely get stopped by a single hand trap, and its interaction now leans on board breakers: Forbidden Droplet, Nibiru and Evenly Matched replace Mulcharmy Fuwalos and Effect Veiler.",
+      "edge": "18 one-card starters (96.0%), Quick-Effect Fusions on the opponent's turn, and 9 board breakers (80.8% to see one in 6 cards), with three Infinite Impermanence still working going first; it's 88.5% to open both a play and interaction.",
+      "risk": "Heavy discard costs drain the hand in long games, and banish or GY hate hits both engines. Going first it has fewer hand traps (Ash ×2, Impermanence ×3, Nibiru ×2), Forbidden Droplet is once per turn, and Branded lost Albion and Branded Opening went to 1 on the Oct 19 list.",
+      "nat": [
+        "Day 2 contender",
+        "Branded made the YCS Houston top 32 but not YCS Orlando's. The Dracotail engine adds resilience the stock lists don't have."
+      ],
+      "reg": [
+        "Top 8 contender",
+        "It opens a full board almost every game, which is how most regionals are won."
+      ],
+      "loc": [
+        "Favorite to win",
+        "Very few local decks can stop two separate Fusion engines."
+      ],
+      "roles": {
+        "starters": [
+          "Fallen of Albaz",
+          "Aluber the Jester of Despia",
+          "Branded Fusion",
+          "Branded Opening",
+          "Guiding Quem, the Virtuous",
+          "Blazing Cartesia, the Virtuous",
+          "Dracotail Faimena",
+          "Dracotail Lukias",
+          "Ketu Dracotail",
+          "Rahu Dracotail",
+          "Fusion Deployment"
+        ],
+        "pieces": [
+          "Incredible Ecclesia, the Virtuous",
+          "Dracotail Urgula",
+          "Dracotail Pan",
+          "Dracotail Mululu",
+          "The Fallen & The Virtuous",
+          "Dracotail Horn",
+          "Branded in High Spirits"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence",
+          "Super Polymerization",
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Super Polymerization",
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
+        ]
+      }
+    },
+    "kashtira-maliss": {
+      "cons": 8.0,
+      "ceil": 8.5,
+      "floor": 7.5,
+      "g1": 8.5,
+      "g2": 6.5,
+      "res": 7.5,
+      "int": 8.0,
+      "meta": 6.5,
+      "diff": 9,
+      "overall": 7.54,
+      "rank": 8,
+      "tier": "B+",
+      "verdict": "A banish-loop Link deck with a thick hand-trap suite. It's strong going first, and two Evenly Matched now give it a real answer to a finished board going second.",
+      "edge": "14 interaction cards plus Bystials, the Kashtira package gives free bodies on an empty field, and four board breakers make it 49.3% to see one in 6 cards.",
+      "risk": "Four breakers is still a modest count, Evenly Matched does nothing in a going-first hand, it no longer runs Droll & Lock Bird, and the Link-only lock needs careful ordering.",
+      "nat": [
+        "Day 2 bubble",
+        "Maliss reached the top 32 at YCS Columbus in May but not at Houston or Orlando. It's playable at a national event, not a favorite."
+      ],
+      "reg": [
+        "Top 16 contender",
+        "Its going-first board plus 12 hand traps is better than most regional fields."
+      ],
+      "loc": [
+        "Top 4 regular",
+        "Consistent and interactive, though the complex sequencing makes misplays costly."
+      ],
+      "roles": {
+        "starters": [
+          "Maliss <P> White Rabbit",
+          "Maliss <P> Dormouse",
+          "Cynet Mining",
+          "Backup @Ignister",
+          "Maliss in Underground",
+          "Terraforming",
+          "Gold Sarcophagus",
+          "Kashtira Fenrir",
+          "Kashtira Unicorn"
+        ],
+        "pieces": [
+          "Maliss <P> March Hare",
+          "Maliss <P> Chessy Cat",
+          "Maliss in the Mirror",
+          "Maliss <C> MTP-07",
+          "Maliss <C> TB-11",
+          "Bystial Druiswurm",
+          "Bystial Magnamhut",
+          "Pressured Planet Wraitsoth"
+        ],
+        "interaction": [
+          "Effect Veiler",
+          "Ghost Ogre & Snow Rabbit",
+          "Nibiru, the Primal Being",
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
+        ]
+      }
+    },
+    "tenpai-wyrm": {
+      "cons": 7.5,
+      "ceil": 9.5,
+      "floor": 7.5,
+      "g1": 7.5,
+      "g2": 8.5,
+      "res": 7.5,
+      "int": 8.5,
+      "meta": 6.0,
+      "diff": 9,
+      "overall": 7.78,
+      "rank": 6,
+      "tier": "A",
+      "verdict": "The biggest high roll in the collection: Swordsoul builds on the Main Phase, then Tenpai Synchros mid-Battle Phase for the kill.",
+      "edge": "Ceiling 9.5. The Battle-Phase OTK can win going second through boards that Main-Phase decks can't break, and Evenly Matched ×2 with Lightning Storm and Nibiru give it four board breakers (49.3% in 6 cards).",
+      "risk": "Three Paidra lift it to 12 one-card starters (85.1%), but there are four engines to sequence, Engage! can now only add Hornet Drones, and Evenly Matched from the hand doesn't mix with the Tenpai Battle Phase.",
+      "nat": [
+        "Day 2 bubble",
+        "Sky Striker shells made YCS top cuts in 2026, and the OTK steals rounds. Execution difficulty is the limiting factor over a long event."
+      ],
+      "reg": [
+        "Top 16 contender",
+        "The Battle-Phase kill punishes players who don't keep Battle-Phase interaction, which is common at regionals."
+      ],
+      "loc": [
+        "Can win",
+        "Explosive enough to beat anyone, though 14.9% of hands still have no one-card starter."
+      ],
+      "roles": {
+        "starters": [
+          "Swordsoul of Mo Ye",
+          "Swordsoul Emergence",
+          "Sangen Summoning",
+          "Sky Striker Mobilize - Engage!",
+          "Tenpai Dragon Paidra"
+        ],
+        "pieces": [
+          "Swordsoul of Taia",
+          "Swordsoul Strategist Longyuan",
+          "Tenyi Spirit - Adhara",
+          "Tenyi Spirit - Vishuda",
+          "Tenyi Spirit - Ashuna",
+          "Tenpai Dragon Chundra",
+          "Tenpai Dragon Fadra",
+          "Sangen Kaimen",
+          "Sky Striker Mecha - Hornet Drones",
+          "Swordsoul Blackout"
+        ],
+        "interaction": [
+          "Droll & Lock Bird",
+          "Nibiru, the Primal Being",
+          "Ash Blossom & Joyous Spring",
+          "Lightning Storm",
+          "Infinite Impermanence",
+          "Swordsoul Blackout",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Lightning Storm",
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
+        ]
+      }
+    },
+    "spright": {
+      "cons": 7.5,
+      "ceil": 8.0,
+      "floor": 7.5,
+      "g1": 7.3,
+      "g2": 8.6,
+      "res": 7.5,
+      "int": 9.0,
+      "meta": 5.5,
+      "diff": 6,
+      "overall": 7.51,
+      "rank": 9,
+      "tier": "B+",
+      "verdict": "A hand-trap-first deck: twenty-one interaction pieces and a solid Level 2 combo when it goes first.",
+      "edge": "21 interaction pieces (99.3% to see one in 6 cards) and 8 board breakers (76.4%), with three Ash Blossom back for Spell searches.",
+      "risk": "The highest brick rate here. With only 4 engine pieces, a hand without a starter rarely recovers, and the Dogmatika locks clash with Spright plays.",
+      "nat": [
+        "Unlikely to top cut",
+        "Spright is several formats old, and its end board is smaller than current Tier 1 decks. The going-second strength keeps it winning rounds."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "3 Nibiru and 3 Evenly Matched punish regional decks that commit everything to one board."
+      ],
+      "loc": [
+        "Top 4 regular",
+        "A field of combo decks with few backrow answers is exactly where this deck thrives."
+      ],
+      "roles": {
+        "starters": [
+          "Spright Blue",
+          "Spright Jet",
+          "Spright Starter",
+          "Dogmatika Ecclesia, the Virtuous",
+          "Nadir Servant"
+        ],
+        "pieces": [
+          "Spright Red",
+          "Spright Carrot",
+          "Dogmatika Fleurdelis, the Knighted"
+        ],
+        "interaction": [
+          "Effect Veiler",
+          "Nibiru, the Primal Being",
+          "Ghost Ogre & Snow Rabbit",
+          "Ghost Mourner & Moonlit Chill",
+          "Droll & Lock Bird",
+          "Harpie's Feather Duster",
+          "Forbidden Droplet",
+          "Infinite Impermanence",
+          "Evenly Matched",
+          "Spright Smashers",
+          "Ash Blossom & Joyous Spring"
+        ],
+        "breakers": [
+          "Evenly Matched",
+          "Forbidden Droplet",
+          "Harpie's Feather Duster",
+          "Nibiru, the Primal Being"
+        ]
+      }
+    },
+    "radiant-typhoon": {
+      "cons": 7.5,
+      "ceil": 8.5,
+      "floor": 7.0,
+      "g1": 7.0,
+      "g2": 8.0,
+      "res": 8.0,
+      "int": 7.5,
+      "meta": 7.5,
+      "diff": 8,
+      "overall": 7.45,
+      "rank": 11,
+      "tier": "B",
+      "verdict": "Three independent engines (Radiant Typhoon, Angelechy and Albaz Fusion), and the most going-second breakers of the Angelechy pair.",
+      "edge": "Angelechy won YCS Orlando on November 7 and took 10 of its 32 top-cut spots, and a Radiant Typhoon deck made that top 8.",
+      "risk": "Only 12 one-card starters (85.1%), Meghala's WIND-only lock blocks every Angelechy and Fusion play (and Lava Golem) that turn, and its new breakers aren't Quick-Plays, so they don't trigger Fonix.",
+      "nat": [
+        "Day 2 contender",
+        "It shares the format's best engine and has 8 breakers going second. A purer Angelechy list would still be favored over this hybrid."
+      ],
+      "reg": [
+        "Top 8 contender",
+        "Its going-second suite (3 Evenly Matched, 2 Super Poly, 2 Nibiru, Lava Golem) handles regional end boards well."
+      ],
+      "loc": [
+        "Favorite to win",
+        "Most local fields can't keep up with three engines plus going-second removal."
+      ],
+      "roles": {
+        "starters": [
+          "Radiant Typhoon Eldam",
+          "Radiant Typhoon Swen",
+          "Angelechy Problem",
+          "Terraforming",
+          "Fallen of Albaz"
+        ],
+        "pieces": [
+          "Radiant Typhoon Fonix, the Great Flame",
+          "Radiant Typhoon Varuroon, the Vibrant Vortex",
+          "Radiant Typhoon Meghala",
+          "Radiant Typhoon Chant",
+          "Radiant Typhoon Vision",
+          "Mystical Space Typhoon",
+          "Radiant Typhoon Manifestation",
+          "Angelechy Opposition",
+          "The Fallen & The Virtuous"
+        ],
+        "interaction": [
+          "Nibiru, the Primal Being",
+          "Ash Blossom & Joyous Spring",
+          "Super Polymerization",
+          "Evenly Matched",
+          "Lava Golem"
+        ],
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Super Polymerization",
+          "Evenly Matched",
+          "Lava Golem"
+        ]
+      },
+      "anchorNotes": {
+        "g1": "Going first it usually ends on Fonix and Marine Eidolon with two Mystical Space Typhoons Set (Line A), which interrupts once or twice, and Lava Golem does nothing going first. The hand test counts how often a hand gets started, not how strong that board is."
+      }
+    },
+    "dinomorphia-ryzeal": {
+      "cons": 7.5,
+      "ceil": 8.0,
+      "floor": 7.5,
+      "g1": 8.0,
+      "g2": 7.5,
+      "res": 6.5,
+      "int": 8.5,
+      "meta": 6.0,
+      "diff": 8,
+      "overall": 7.46,
+      "rank": 10,
+      "tier": "B",
+      "verdict": "A Trap-lock control deck that spends Life Points as a resource. Its 20 interaction pieces are second only to Spright's 21.",
+      "edge": "95.5% to open a play plus interaction, second only to Runick Typhoon, and 90.9% to hold 2+ interaction going second. Rexterm's negation shuts down combo turns.",
+      "risk": "Nibiru and two Super Polymerization are its going-second board breakers (39.4% to see one in 6 cards, up from 15%). It also keeps its own LP low, so burn or a single big attack can end it.",
+      "nat": [
+        "Day 2 bubble",
+        "Rexterm locks out combo-heavy fields, which is most of the current format. Two Super Polymerization help against established boards, but three breakers still trail the best going-second decks."
+      ],
+      "reg": [
+        "Top 16 contender",
+        "Strong against regional combo decks that aren't prepared for Trap-based negation."
+      ],
+      "loc": [
+        "Top 4 regular",
+        "Very hard to beat for players who don't side in backrow removal."
+      ],
+      "roles": {
+        "starters": [
+          "Dinomorphia Therizia",
+          "Fossil Dig",
+          "Sword Ryzeal",
+          "Ice Ryzeal",
+          "Bonfire",
+          "Dinomorphia Frenzy",
+          "Dinomorphia Domain"
+        ],
+        "pieces": [
+          "Dinomorphia Diplos",
+          "Miscellaneousaurus",
+          "Dinomorphia Alert",
+          "Trap Trick",
+          "Ext Ryzeal",
+          "Kashtira Fenrir",
+          "Pressured Planet Wraitsoth"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Effect Veiler",
+          "Ghost Ogre & Snow Rabbit",
+          "Super Polymerization",
+          "Dinomorphia Domain",
+          "Dinomorphia Frenzy",
+          "Infinite Impermanence",
+          "Nibiru, the Primal Being"
+        ],
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "white-forest": {
+      "cons": 8.0,
+      "ceil": 9.0,
+      "floor": 7.0,
+      "g1": 8.0,
+      "g2": 8.0,
+      "res": 7.0,
+      "int": 8.5,
+      "meta": 5.5,
+      "diff": 8,
+      "overall": 7.78,
+      "rank": 5,
+      "tier": "A",
+      "verdict": "A high-ceiling Synchro and Fusion combo deck where Super Polymerization doubles as an extender and a going-second answer.",
+      "edge": "Ceiling 9.0, 16 starters and two engines, and now 65.0% to hold a breaker going second (Forbidden Droplet ×2, Super Polymerization ×3, Nibiru).",
+      "risk": "Fuwalos and Droplet do little going first, and Witch's DARK Extra Deck lock punishes sequencing mistakes. Azamina Ilia Silvia is Forbidden.",
+      "nat": [
+        "Unlikely to top cut",
+        "The Azamina hit removed part of its ceiling, and White Forest isn't a current national-level archetype. It can still take rounds off strong decks."
+      ],
+      "reg": [
+        "Top 16 contender",
+        "Its high-roll boards beat most regional decks, and it now has a real going-second plan."
+      ],
+      "loc": [
+        "Top 4 regular",
+        "Its explosive turns outclass most local boards."
+      ],
+      "roles": {
+        "starters": [
+          "Elzette of the White Forest",
+          "Silvy of the White Forest",
+          "Witch of the White Forest",
+          "Diabellstar the Black Witch",
+          "WANTED: Seeker of Sinful Spoils",
+          "Tales of the White Forest"
+        ],
+        "pieces": [
+          "Elzette, Azamina of the White Forest",
+          "Astellar of the White Forest",
+          "Diabellze the White Witch",
+          "Diabellstar Vengeance",
+          "Filia Diabell",
+          "Sinful Spoils of Subversion - Snake-Eye",
+          "Sinful Spoils of Slumber - Morrian",
+          "Curse of Diabell"
+        ],
+        "interaction": [
+          "Nibiru, the Primal Being",
+          "Mulcharmy Fuwalos",
+          "Effect Veiler",
+          "Droll & Lock Bird",
+          "Ghost Ogre & Snow Rabbit",
+          "Ash Blossom & Joyous Spring",
+          "Super Polymerization",
+          "Forbidden Droplet"
+        ],
+        "breakers": [
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "horus-mitsurugi": {
+      "cons": 7.5,
+      "ceil": 8.5,
+      "floor": 6.5,
+      "g1": 8.0,
+      "g2": 6.5,
+      "res": 7.5,
+      "int": 8.5,
+      "meta": 5.5,
+      "diff": 7,
+      "overall": 7.27,
+      "rank": 12,
+      "tier": "B",
+      "verdict": "A grinding deck with three engines: GY recursion, Ritual board wipes, and a Fiendsmith line, backed by 11 hand traps and, going second, two Evenly Matched.",
+      "edge": "Murakumo and Desirae each stop a play on their turn, 13 interaction cards (two or more in 64.9% of going-second hands), four board breakers (49.3% to see one in 6 cards), and a 10,600-damage line going second.",
+      "risk": "Losing Habakiri on Oct 19 caps the Mitsurugi half, an opposing Droll & Lock Bird stops nearly every search, and without Mitsurugi Great Purification it has one Set negate fewer going first (87.7% to open a one-card starter).",
+      "nat": [
+        "Unlikely to top cut",
+        "Mitsurugi lost Habakiri on the Oct 19 list and now sits around Tier 3–4 in the TCG; the extra hand traps make this build sturdier, not a top-cut favorite."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "Recursion plus the Murakumo and Desirae negates wins long games against regional decks without banish effects."
+      ],
+      "loc": [
+        "Top 4 regular",
+        "Few local decks can grind through repeated GY revivals and a Murakumo wipe."
+      ],
+      "roles": {
+        "starters": [
+          "Imsety, Glory of Horus",
+          "King's Sarcophagus",
+          "Walls of the Imperial Tomb",
+          "Ragged Records of Rites",
+          "Pre-Preparation of Rites",
+          "Fiendsmith Engraver",
+          "Fiendsmith's Tract"
+        ],
+        "pieces": [
+          "Hapi, Guidance of Horus",
+          "Ame no Murakumo no Mitsurugi",
+          "Futsu no Mitama no Mitsurugi",
+          "Mitsurugi no Mikoto, Aramasa",
+          "Mitsurugi no Mikoto, Saji",
+          "Mitsurugi Mirror",
+          "Mitsurugi Ritual",
+          "Mitsurugi Prayers",
+          "Lacrima the Crimson Tears",
+          "Fabled Lurrie"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence",
+          "Effect Veiler",
+          "Nibiru, the Primal Being",
+          "Ghost Ogre & Snow Rabbit",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Evenly Matched"
+        ]
+      }
+    },
+    "earthbound-resonator": {
+      "cons": 7.0,
+      "ceil": 8.5,
+      "floor": 6.0,
+      "g1": 7.5,
+      "g2": 7.0,
+      "res": 7.0,
+      "int": 7.5,
+      "meta": 4.5,
+      "diff": 8,
+      "overall": 7.09,
+      "rank": 16,
+      "tier": "B",
+      "verdict": "A Red Dragon Archfiend Synchro grind deck with a separate Horus engine as insurance.",
+      "edge": "Ceiling 8.5, and the Horus half builds a board even if the Resonator chain is stopped. Two Red Dragon Archfiend's Chains add a searchable multi-monster negate for going second.",
+      "risk": "Resonator effects lock you to DARK Dragon Synchros (Super Polymerization's Fusions and the generic Extra Deck are off on those turns), and GY hate shuts off most of both engines.",
+      "nat": [
+        "Unlikely to top cut",
+        "Neither Resonator nor RDA is a current national-level deck, and Necrovalley-style hate is common at that level."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Good enough to win rounds, but the lock-heavy combo is easy to disrupt."
+      ],
+      "loc": [
+        "Can win",
+        "The independent Horus engine is a real edge against local hand-trap counts."
+      ],
+      "roles": {
+        "starters": [
+          "Soul Resonator",
+          "Resonator Call",
+          "Crimson Gaia",
+          "Imsety, Glory of Horus",
+          "King's Sarcophagus",
+          "Earthbound Prisoner Stone Sweeper"
+        ],
+        "pieces": [
+          "Bone Archfiend",
+          "Crimson Resonator",
+          "Vision Resonator",
+          "Darkness Resonator",
+          "Earthbound Immortal Red Nova",
+          "Power Vice Dragon",
+          "Hapi, Guidance of Horus",
+          "Chicken Game",
+          "Terraforming"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Droll & Lock Bird",
+          "Nibiru, the Primal Being",
+          "Effect Veiler",
+          "Ghost Ogre & Snow Rabbit",
+          "Super Polymerization",
+          "Infinite Impermanence",
+          "Red Dragon Archfiend's Chains"
+        ],
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Red Dragon Archfiend's Chains",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "ignister": {
+      "cons": 8.0,
+      "ceil": 8.0,
+      "floor": 5.5,
+      "g1": 7.5,
+      "g2": 8.0,
+      "res": 5.5,
+      "int": 6.5,
+      "meta": 4.5,
+      "diff": 7,
+      "overall": 7.03,
+      "rank": 17,
+      "tier": "B",
+      "verdict": "A fast Cyberse Link combo with many one-card starters and a strong hand-trap suite.",
+      "edge": "18 starters (96.0%) and 13 interaction pieces, plus five going-second breakers: Ra - Sphere Mode, two Dark Ruler No More and two Nibiru.",
+      "risk": "One of the lowest floors here: one interruption plus single copies of the WATER and WIND pieces makes recovery hard. A.I. Meet You's lock blanks your own hand traps, and Dark Ruler No More gives up that turn's damage.",
+      "nat": [
+        "Unlikely to top cut",
+        "Not a current national-level archetype, and its recovery after a hand trap is poor."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Its speed can beat opponents who don't keep hand traps."
+      ],
+      "loc": [
+        "Can win",
+        "Consistent openers win many local rounds."
+      ],
+      "roles": {
+        "starters": [
+          "Achichi @Ignister",
+          "Pikari @Ignister",
+          "Backup @Ignister",
+          "Cynet Mining",
+          "A.I. Meet You",
+          "Ignister A.I.Land"
+        ],
+        "pieces": [
+          "Hiyari @Ignister",
+          "Bururu @Ignister",
+          "Doyon @Ignister",
+          "Doshin @Ignister",
+          "Linkslayer @Ignister",
+          "Wizard @Ignister",
+          "FA.I.ghting Spirit",
+          "A.I.dle Reborn"
+        ],
+        "interaction": [
+          "Effect Veiler",
+          "Ash Blossom & Joyous Spring",
+          "Dark Ruler No More",
+          "Droll & Lock Bird",
+          "Nibiru, the Primal Being",
+          "The Winged Dragon of Ra - Sphere Mode",
+          "Infinite Impermanence"
+        ],
+        "breakers": [
+          "Dark Ruler No More",
+          "Nibiru, the Primal Being",
+          "The Winged Dragon of Ra - Sphere Mode"
+        ]
+      }
+    },
+    "blackwing-angelechy": {
+      "cons": 7.0,
+      "ceil": 8.5,
+      "floor": 6.0,
+      "g1": 7.5,
+      "g2": 6.5,
+      "res": 6.5,
+      "int": 6.5,
+      "meta": 7.0,
+      "diff": 7,
+      "overall": 6.9,
+      "rank": 21,
+      "tier": "B",
+      "verdict": "A Blackwing Synchro swarm with Angelechy as a parallel value engine. It's explosive going first.",
+      "edge": "Ceiling 8.5, and it shares the Angelechy engine that won YCS Orlando.",
+      "risk": "Nibiru and two Effect Veiler are back, but it is still only 49.3% to see a breaker in 6 cards, and two different Extra Deck locks constrain its lines.",
+      "nat": [
+        "Unlikely to top cut",
+        "Angelechy is top tier, but the Blackwing half dilutes it. Players who want Angelechy at a national event play the pure version."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "Strong going first. Losing the die roll is its main risk."
+      ],
+      "loc": [
+        "Top 4 regular",
+        "Its Synchro swarm overwhelms most local boards."
+      ],
+      "roles": {
+        "starters": [
+          "Blackwing - Simoon the Poison Wind",
+          "Blackwing - Sudri the Phantom Glimmer",
+          "Angelechy Problem",
+          "Terraforming"
+        ],
+        "pieces": [
+          "Blackwing - Vata the Emblem of Wandering",
+          "Blackwing - Shamal the Sandstorm",
+          "Blackwing - Oroshi the Squall",
+          "Blackwing - Zephyros the Elite",
+          "Blackwing - Harmattan the Dust",
+          "Blackwing - Sharnga the Waning Moon",
+          "Black Whirlwind",
+          "Black Feather Whirlwind",
+          "Angelechy Opposition",
+          "Angelechy Strategy Score"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Droll & Lock Bird",
+          "Super Polymerization",
+          "Infinite Impermanence",
+          "Nibiru, the Primal Being",
+          "Effect Veiler"
+        ],
+        "breakers": [
+          "Nibiru, the Primal Being",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "swordsoul-tenyi": {
+      "cons": 7.5,
+      "ceil": 7.5,
+      "floor": 8.0,
+      "g1": 7.0,
+      "g2": 7.5,
+      "res": 7.0,
+      "int": 8.0,
+      "meta": 4.5,
+      "diff": 6,
+      "overall": 7.21,
+      "rank": 13,
+      "tier": "B",
+      "verdict": "A grinding control deck with deep interaction on the board and in hand, now with 11 one-card starters thanks to its Adventurer engine.",
+      "edge": "Floor 8.0, with 17 interaction pieces and 2 Evenly Matched, and 82.0% to open a starter. It wins long games.",
+      "risk": "Rite of Aramesir switches off a Normal Summoned Mo Ye or Taia for the turn, the Adventurer Token can't make Chixiao or Baxia, and its end board is still small.",
+      "nat": [
+        "Unlikely to top cut",
+        "The low ceiling can't keep up with current Tier 1 boards."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "11 one-card starters and 17 interaction pieces mean it rarely bricks or gets run over across a long Swiss day."
+      ],
+      "loc": [
+        "Top 8 regular",
+        "Very hard to blow out, even if it rarely dominates."
+      ],
+      "roles": {
+        "starters": [
+          "Swordsoul of Mo Ye",
+          "Swordsoul Emergence",
+          "Rite of Aramesir",
+          "Fateful Adventure",
+          "Water Enchantress of the Temple"
+        ],
+        "pieces": [
+          "Swordsoul of Taia",
+          "Swordsoul Strategist Longyuan",
+          "Tenyi Spirit - Adhara",
+          "Tenyi Spirit - Vishuda",
+          "Tenyi Spirit - Ashuna",
+          "Tenyi Spirit - Suruya",
+          "Swordsoul Blackout"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Bystial Magnamhut",
+          "Bystial Druiswurm",
+          "Ghost Ogre & Snow Rabbit",
+          "Droll & Lock Bird",
+          "Nibiru, the Primal Being",
+          "Wandering Gryphon Rider",
+          "Harpie's Feather Duster",
+          "Infinite Impermanence",
+          "Swordsoul Blackout",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Evenly Matched",
+          "Harpie's Feather Duster",
+          "Nibiru, the Primal Being"
+        ]
+      }
+    },
+    "primite-blue-eyes": {
+      "cons": 8.0,
+      "ceil": 8.0,
+      "floor": 6.0,
+      "g1": 8.0,
+      "g2": 6.5,
+      "res": 7.0,
+      "int": 7.5,
+      "meta": 4.5,
+      "diff": 6,
+      "overall": 7.1,
+      "rank": 15,
+      "tier": "B",
+      "verdict": "A classic Blue-Eyes control deck with two engines that reach the same double-negate board.",
+      "edge": "Strong going first (Spirit Dragon, Ultimate Spirit Dragon, Stardust Sifr) with 17 starters, including three Blue Abyss.",
+      "risk": "Four true board breakers (Lightning Storm ×2, Evenly Matched ×2: 49.3% to see one in 6 cards), but only six hand traps, so it opens a play plus interaction going first less often (72.9%, down from 80.7%).",
+      "nat": [
+        "Unlikely to top cut",
+        "Its going-second tools are better but still thin for a long event."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Its going-first board holds against regional decks; its going-second games are improved but still its weaker half."
+      ],
+      "loc": [
+        "Can win",
+        "A board with multiple negates beats most local decks."
+      ],
+      "roles": {
+        "starters": [
+          "Sage with Eyes of Blue",
+          "Wishes for Eyes of Blue",
+          "Bingo Machine, Go!!!",
+          "Primite Dragon Ether Beryl",
+          "Primite Lordly Lode",
+          "Deep-Eyes White Dragon, the Blue Abyss"
+        ],
+        "pieces": [
+          "Blue-Eyes White Dragon",
+          "Maiden of White",
+          "Neo Kaiser Sea Horse",
+          "Mausoleum of White",
+          "Roar of the Blue-Eyed Dragons",
+          "True Light"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Primite Drillbeam",
+          "Infinite Impermanence",
+          "Lightning Storm",
+          "Majesty of the White Dragons",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Lightning Storm",
+          "Evenly Matched"
+        ]
+      }
+    },
+    "runick-typhoon": {
+      "cons": 8.0,
+      "ceil": 7.0,
+      "floor": 7.0,
+      "g1": 8.0,
+      "g2": 7.0,
+      "res": 7.0,
+      "int": 8.5,
+      "meta": 5.0,
+      "diff": 8,
+      "overall": 7.57,
+      "rank": 7,
+      "tier": "B+",
+      "verdict": "A floodgate control deck that wins by milling. It never bricks, and three Super Polymerization now give it unrespondable monster removal going second.",
+      "edge": "0% brick rate, Inspector Boarder plus Dimensional Fissure lock out decks that use the Extra Deck or GY heavily, and 6 board breakers make it 65.0% to see one in 6 cards.",
+      "risk": "Inspector Boarder limits your own Fusions too, Super Polymerization only works when their monsters' Types or Attributes fit one of the four Fusions, and with Runick Allure and Mystical Space Typhoon cut it mills more slowly and has less backrow removal.",
+      "nat": [
+        "Unlikely to top cut",
+        "Floodgate decks get sided against heavily over a long event, even with Super Polymerization."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "Many regional players don't side in answers to Boarder or Fissure."
+      ],
+      "loc": [
+        "Can win",
+        "Can lock out unprepared opponents completely."
+      ],
+      "roles": {
+        "starters": [
+          "Runick Fountain",
+          "Runick Tip",
+          "Inspector Boarder",
+          "Dimensional Fissure",
+          "Pot of Desires"
+        ],
+        "pieces": [
+          "Runick Freezing Curses",
+          "Runick Dispelling",
+          "Runick Golden Droplet",
+          "Runick Smiting Storm",
+          "Runick Slumber",
+          "Runick Flashing Fire",
+          "Runick Destruction",
+          "Radiant Typhoon Vision",
+          "Multi-Universe",
+          "Terraforming"
+        ],
+        "interaction": [
+          "Runick Freezing Curses",
+          "Runick Dispelling",
+          "Runick Smiting Storm",
+          "Runick Flashing Fire",
+          "Runick Destruction",
+          "Forbidden Droplet",
+          "Harpie's Feather Duster",
+          "Super Polymerization"
+        ],
+        "breakers": [
+          "Forbidden Droplet",
+          "Harpie's Feather Duster",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "metalmorph-fiendsmith": {
+      "cons": 8.7,
+      "ceil": 8.5,
+      "floor": 7.0,
+      "g1": 8.0,
+      "g2": 8.0,
+      "res": 7.5,
+      "int": 8.0,
+      "meta": 3.8,
+      "diff": 7,
+      "overall": 7.85,
+      "rank": 4,
+      "tier": "A",
+      "verdict": "A Max Metalmorph Trap toolbox whose Branded engine now makes the Dragon and Fiend it Tributes, with no dead Red-Eyes cards left.",
+      "edge": "18 one-card starters (96.0%), 14 interaction pieces and 8 breakers (76.4% to see one in 6 cards), and bosses that come out at Trap speed, which avoids Extra Deck hate.",
+      "risk": "The key card is still a Trap, only four going-first hand traps (Ash ×2, Impermanence ×2) plus Nibiru, one Fallen of Albaz shared by Branded Fusion and High Spirits, and Branded turns lock the Extra Deck to Fusions.",
+      "nat": [
+        "Unlikely to top cut",
+        "Not a meta deck, though the Branded engine gives it a far better going-second game."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Consistency carries it through weaker rounds."
+      ],
+      "loc": [
+        "Can win",
+        "Its Trap-speed bosses surprise players who don't know the deck."
+      ],
+      "roles": {
+        "starters": [
+          "Metal Illusionist",
+          "Zoa the Fiendish Beast",
+          "Incoming Machine!",
+          "Metalflame Swordsman",
+          "Aluber the Jester of Despia",
+          "Branded Fusion",
+          "Branded Opening",
+          "Branded in High Spirits"
+        ],
+        "pieces": [
+          "Max Metalmorph",
+          "Flame Coating Metalmorph",
+          "Red-Eyes Metal Claws Dragon",
+          "Red-Eyes Black Fullmetal Dragon",
+          "Metalzoa X"
+        ],
+        "interaction": [
+          "Nibiru, the Primal Being",
+          "Ash Blossom & Joyous Spring",
+          "Super Polymerization",
+          "Fallen of Albaz",
+          "Infinite Impermanence",
+          "Forbidden Droplet",
+          "The Fallen & The Virtuous",
+          "Time Engine",
+          "Evenly Matched"
+        ],
+        "breakers": [
+          "Forbidden Droplet",
+          "Nibiru, the Primal Being",
+          "Super Polymerization",
+          "Time Engine",
+          "Evenly Matched"
+        ]
+      }
+    },
+    "gren-maju": {
+      "cons": 7.5,
+      "ceil": 9.0,
+      "floor": 7.0,
+      "g1": 9.0,
+      "g2": 8.0,
+      "res": 6.5,
+      "int": 9.0,
+      "meta": 5.5,
+      "diff": 9,
+      "overall": 7.89,
+      "rank": 3,
+      "tier": "A",
+      "verdict": "A layered floodgate lock with two banish-scaling attackers. Twelve monsters and fewer overlapping floodgates mean it sets up the lock far more often.",
+      "edge": "Strong going first: Inspector Boarder, Dimensional Fissure and Macro Cosmos shut out GY decks and most monster effects, and apart from the two Gameciel, every interaction piece is a Spell or Trap that still works under the lock. Ten board breakers (84.5% to see one in 6 cards) make it just as strong going second.",
+      "risk": "Its floodgates still restrict its own cards, Spell/Trap removal undoes the lock, and only Solemn Judgment answers a Feather Duster.",
+      "nat": [
+        "Unlikely to top cut",
+        "Floodgate decks get sided against, and the current top decks have answers."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "Ten breakers and a steadier lock win rounds against GY-dependent and combo decks."
+      ],
+      "loc": [
+        "Can win",
+        "Opponents unfamiliar with stacked floodgates often can't play at all."
+      ],
+      "roles": {
+        "starters": [
+          "Inspector Boarder",
+          "Macro Cosmos",
+          "Dimensional Fissure",
+          "Necrovalley",
+          "Pot of Duality",
+          "Pot of Desires",
+          "Card of Demise",
+          "Pot of Prosperity"
+        ],
+        "pieces": [
+          "Gren Maju Da Eiza",
+          "Eater of Millions",
+          "Gizmek Orochi, the Serpentron Sky Slasher"
+        ],
+        "interaction": [
+          "Gameciel, the Sea Turtle Kaiju",
+          "Harpie's Feather Duster",
+          "Raigeki",
+          "Super Polymerization",
+          "Evenly Matched",
+          "Infinite Impermanence",
+          "Solemn Judgment",
+          "Solemn Strike"
+        ],
+        "breakers": [
+          "Evenly Matched",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Harpie's Feather Duster",
+          "Raigeki",
+          "Super Polymerization"
+        ]
+      }
+    },
+    "ryu-ge-mitsurugi": {
+      "cons": 6.5,
+      "ceil": 8.5,
+      "floor": 6.0,
+      "g1": 7.5,
+      "g2": 8.0,
+      "res": 7.0,
+      "int": 8.0,
+      "meta": 5.0,
+      "diff": 8,
+      "overall": 6.99,
+      "rank": 19,
+      "tier": "B",
+      "verdict": "A Level 10 Pendulum control deck plus a Mitsurugi Ritual engine, closing with Xyz and Link Monsters. A Kaiju package now gives it real answers going second.",
+      "edge": "Ceiling 8.5. Four going-second breakers (Kaiju Slumber, Dogoran, Gameciel, Nibiru) and 12 interaction pieces, with Magatama Set for the opponent's turn.",
+      "risk": "Only 8 one-card starters (69.4%), the Mitsurugi half needs two cards, and War Zone locks out the whole Extra Deck that turn.",
+      "nat": [
+        "Unlikely to top cut",
+        "A Mitsurugi deck reached the top cut at YCS Columbus in May, but this hybrid lacks the interaction for a long event."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Its board wipes win rounds, but light interaction leaves it exposed."
+      ],
+      "loc": [
+        "Can win",
+        "Board wipes and big bodies overwhelm many local decks."
+      ],
+      "roles": {
+        "starters": [
+          "Ryu-Ge Rising",
+          "The Melody of Awakening Dragon",
+          "Sosei Ryu-Ge Mistva"
+        ],
+        "pieces": [
+          "Tensei Ryu-Ge Anva",
+          "Genro Ryu-Ge Hakva",
+          "Kairo Ryu-Ge Emva",
+          "Kyoro Ryu-Ge Kaiva",
+          "Ryu-Ge War Zone",
+          "Ryu-Ge Realm - Dino Domains",
+          "Ryu-Ge Realm - Wyrm Winds",
+          "Ryu-Ge Realm - Sea Spires",
+          "Ame no Murakumo no Mitsurugi",
+          "Futsu no Mitama no Mitsurugi",
+          "Mitsurugi Ritual",
+          "Mitsurugi Prayers",
+          "Mitsurugi no Mikoto, Saji",
+          "Pre-Preparation of Rites",
+          "Mitsurugi Mirror"
+        ],
+        "interaction": [
+          "Bystial Magnamhut",
+          "Ash Blossom & Joyous Spring",
+          "Nibiru, the Primal Being",
+          "Infinite Impermanence",
+          "Mitsurugi Magatama",
+          "Interrupted Kaiju Slumber",
+          "Dogoran, the Mad Flame Kaiju",
+          "Gameciel, the Sea Turtle Kaiju"
+        ],
+        "breakers": [
+          "Dogoran, the Mad Flame Kaiju",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Interrupted Kaiju Slumber",
+          "Nibiru, the Primal Being"
+        ]
+      }
+    },
+    "synchron": {
+      "cons": 7.5,
+      "ceil": 7.5,
+      "floor": 6.5,
+      "g1": 6.5,
+      "g2": 8.0,
+      "res": 6.5,
+      "int": 8.5,
+      "meta": 3.5,
+      "diff": 7,
+      "overall": 7.1,
+      "rank": 14,
+      "tier": "B",
+      "verdict": "A Synchron toolbox with a heavy going-second package: Junk Speeder lines going first, ten board breakers going second.",
+      "edge": "15 one-card starters (91.9% to open one), 17 interaction pieces and 10 board breakers (84.5% to see one in 6 cards), with Clear Wing FHD, PEP and Chengying adding removal from the Extra Deck.",
+      "risk": "Evenly Matched does little going first, Nibiru Tributes your own board if used on your turn, Ash Blossom on Fellowship or Junk Speeder still cuts the turn, and the Synchro-only locks keep Super Polymerization for the start of a turn.",
+      "nat": [
+        "Unlikely to top cut",
+        "Its going-second game is real now, but its end boards are still small for current Tier 1 decks."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Consistency and ten breakers win rounds against weaker decks."
+      ],
+      "loc": [
+        "Top 8 regular",
+        "Reliable, and fun to pilot."
+      ],
+      "roles": {
+        "starters": [
+          "Junk Synchron",
+          "Full-Speed Warrior",
+          "Synchro Fellowship",
+          "Tuning",
+          "Reinforcement of the Army",
+          "Stardust Synchron"
+        ],
+        "pieces": [
+          "Wheel Synchron",
+          "Revolution Synchron",
+          "Assault Synchron",
+          "Scrap Synchron",
+          "Junk Meister",
+          "Synchro Emergency"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Super Polymerization",
+          "Infinite Impermanence",
+          "Forbidden Droplet",
+          "Evenly Matched",
+          "Bystial Druiswurm",
+          "Nibiru, the Primal Being"
+        ],
+        "breakers": [
+          "Evenly Matched",
+          "Forbidden Droplet",
+          "Super Polymerization",
+          "Nibiru, the Primal Being"
+        ]
+      }
+    },
+    "lunalight": {
+      "cons": 7.6,
+      "ceil": 7.5,
+      "floor": 7.0,
+      "g1": 7.0,
+      "g2": 7.5,
+      "res": 6.0,
+      "int": 7.5,
+      "meta": 3.8,
+      "diff": 7,
+      "overall": 6.98,
+      "rank": 20,
+      "tier": "B",
+      "verdict": "The Lunalight Fusion engine at full ratios, going straight to Liger Dancer through Kaleido Chick, now with a real going-second package.",
+      "edge": "14 one-card starters plus Pot of Prosperity, Serenade Dance lines with no Extra Deck lock, and up to three Liger Dancers that wipe every Special Summoned monster.",
+      "risk": "11 interaction pieces and 6 breakers (Lava Golem ×3, Nibiru ×2, Gameciel), but Lava Golem is dead going first, and Leo Dancer can't be Summoned, so Liger Dancer depends on Kaleido Chick, Heavy Polymerization or Lunalight Fusion.",
+      "nat": [
+        "Unlikely to top cut",
+        "Not a current national-level deck, and its interaction is still below the event decks."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Liger Dancer board wipes can steal games."
+      ],
+      "loc": [
+        "Can win",
+        "Fun, consistent, and capable of big swing turns."
+      ],
+      "roles": {
+        "starters": [
+          "Lunalight Gold Leo",
+          "Fire Formation - Tenki",
+          "Lunalight Masquerade",
+          "Lunalight Kaleido Chick",
+          "Foolish Burial Goods",
+          "Foolish Burial"
+        ],
+        "pieces": [
+          "Lunalight Yellow Marten",
+          "Lunalight Silver Hound",
+          "Lunalight Black Sheep",
+          "Lunalight Scarlet Tiger",
+          "Lunalight Serenade Dance",
+          "Luna Light Perfume",
+          "Lunalight Fusion",
+          "Polymerization",
+          "Heavy Polymerization",
+          "Pot of Prosperity"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Nibiru, the Primal Being",
+          "Infinite Impermanence",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Lava Golem"
+        ],
+        "breakers": [
+          "Gameciel, the Sea Turtle Kaiju",
+          "Nibiru, the Primal Being",
+          "Lava Golem"
+        ]
+      },
+      "anchorNotes": {
+        "g1": "Going first it ends on a single Liger Dancer (Line A) with Infinite Impermanence ×2 and Ash Blossom ×3 behind it, and Lava Golem ×3 does nothing going first. The hand test counts how often a hand gets started, not how strong that board is."
+      }
+    },
+    "8-axis": {
+      "cons": 6.5,
+      "ceil": 8.5,
+      "floor": 7.0,
+      "g1": 7.0,
+      "g2": 8.5,
+      "res": 6.0,
+      "int": 6.5,
+      "meta": 6.0,
+      "diff": 6,
+      "overall": 7.0,
+      "rank": 18,
+      "tier": "B",
+      "verdict": "A dedicated going-second deck: clear the board with one-sided breakers, then two free Level 8s make a 9,000 ATK Numeron. Ash Blossom and Effect Veiler give it six hand traps for the opponent's turn.",
+      "edge": "Going second 8.5: twelve starters with three Walls of the Imperial Tomb and three Kashtira Fenrir (85.1%), ten breakers (84.5% to see one in 6 cards), including four Kaiju that Tribute past protection, and any two Level 8s are lethal through Draglubion into Numeron.",
+      "risk": "Going first it still ends on one Rank 8 negate and Kashtira Fenrir plus hand traps, it has no draw spell, and Draglubion's lock means one negation on Numeron can end the turn.",
+      "nat": [
+        "Unlikely to top cut",
+        "A one-dimensional going-second plan struggles over nine rounds, especially against Angelechy."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Wins any game it goes second against monster-heavy boards."
+      ],
+      "loc": [
+        "Can win",
+        "Most locals boards can't stop Kaiju Tributes, Raigeki and a 9,000 ATK attack."
+      ],
+      "roles": {
+        "starters": [
+          "Imsety, Glory of Horus",
+          "King's Sarcophagus",
+          "Kashtira Fenrir",
+          "Pressured Planet Wraitsoth",
+          "Walls of the Imperial Tomb"
+        ],
+        "pieces": [
+          "Gizmek Orochi, the Serpentron Sky Slasher",
+          "Alpha, the Master of Beasts",
+          "Danger! Bigfoot!",
+          "Danger! Thunderbird!",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Dogoran, the Mad Flame Kaiju",
+          "Gadarla, the Mystery Dust Kaiju",
+          "Hapi, Guidance of Horus"
+        ],
+        "interaction": [
+          "Effect Veiler",
+          "Interrupted Kaiju Slumber",
+          "Lightning Storm",
+          "Raigeki",
+          "Harpie's Feather Duster",
+          "Ash Blossom & Joyous Spring"
+        ],
+        "breakers": [
+          "Dogoran, the Mad Flame Kaiju",
+          "Gadarla, the Mystery Dust Kaiju",
+          "Gameciel, the Sea Turtle Kaiju",
+          "Harpie's Feather Duster",
+          "Interrupted Kaiju Slumber",
+          "Lightning Storm",
+          "Raigeki"
+        ]
+      }
+    }
+  },
+  "asOf": "2026-12-14",
+  "guests": {
+    "_readme": "Joey's Decks (guest chapter): scored with the same model and hand test as the collection, but kept out of the ranking. 'wouldRank' is worked out by the build. Written ratings: Aromage Rikka and Odd-Eyes Z-ARC from the Dec 11 ratings, D/D/D from the Dec 2 rating with meta fit 5.5.",
+    "aromage-rikka": {
+      "cons": 7.5,
+      "ceil": 7.5,
+      "floor": 7.5,
+      "g1": 7.5,
+      "g2": 7.0,
+      "res": 7.0,
+      "int": 7.5,
+      "meta": 4.5,
+      "diff": 7,
+      "verdict": "A Life Point control deck with real reach: Aroma monsters keep its LP ahead, Rikka Plants add a negate, the Winds Continuous Traps turn every LP gain into removal, and four board breakers give it a going-second plan.",
+      "edge": "12 one-card starters with Rikka Petal, Rikka Glamour and Lonefire Blossom to dig (1.3% bricks), a back row that keeps working turn after turn (Dried Winds destroys a monster on each LP gain, Blessed Winds recycles Aroma monsters), and Evenly Matched, Dark Ruler No More, Lightning Storm and Harpie's Feather Duster going second.",
+      "risk": "Its interruptions depend on gaining LP first, so Ash Blossom or Infinite Impermanence on the opening Rosalina or Rikka Petal cuts the turn short, and a well-timed Feather Duster or Lightning Storm on the Winds takes the engine apart.",
+      "nat": [
+        "Unlikely to top cut",
+        "The LP engine is slower than current Tier 1 decks and its board has fewer hard negates."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Hand traps, four breakers and the Winds lock win rounds against decks that can't grind."
+      ],
+      "loc": [
+        "Top 8 regular",
+        "Unusual to play against, and few local decks handle the Winds lock well."
+      ],
+      "roles": {
+        "starters": [
+          "Aromalilith Rosalina",
+          "Lonefire Blossom",
+          "Rikka Petal",
+          "Rikka Glamour",
+          "One for One"
+        ],
+        "pieces": [
+          "Aromage Laurel",
+          "Rikka Princess",
+          "Aromaseraphy Angelica",
+          "Aromage Marjoram",
+          "Aroma Garden",
+          "Aroma Gardening",
+          "Terraforming",
+          "Aroma Blend",
+          "Humid Winds",
+          "Blessed Winds"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Ghost Ogre & Snow Rabbit",
+          "Infinite Impermanence",
+          "Evenly Matched",
+          "Dark Ruler No More",
+          "Lightning Storm",
+          "Harpie's Feather Duster",
+          "Dried Winds"
+        ],
+        "breakers": [
+          "Evenly Matched",
+          "Dark Ruler No More",
+          "Lightning Storm",
+          "Harpie's Feather Duster"
+        ]
+      }
+    },
+    "ddd": {
+      "cons": 8.0,
+      "ceil": 8.5,
+      "floor": 7.0,
+      "g1": 8.5,
+      "g2": 7.0,
+      "res": 7.5,
+      "int": 7.5,
+      "meta": 5.5,
+      "diff": 9,
+      "verdict": "A long D/D/D Pendulum combo: Dark Contract with the Gate and Zero Doom Queen Machinex start the chain, and a full Extra Deck of D/D/D kings ends it with removal and negates.",
+      "edge": "13 one-card starters and 20 engine pieces mean almost every hand has a play (0.3% bricks), and Machinex, Dark Contract with the Witch and D/D/D Headhunt give it removal and monster theft on the opponent's turn.",
+      "risk": "Ash Blossom on Dark Contract with the Gate or Copernicus slows the whole line, the Dark Contracts cost 1000 LP each Standby Phase, and the hand test counts only Supreme King Kaiser as a board breaker, so going second leans on Witch, Headhunt and Machinex once its turn is under way.",
+      "nat": [
+        "Unlikely to top cut",
+        "Strong going first, but its going-second game is thin against current boards."
+      ],
+      "reg": [
+        "Top 32 possible",
+        "A practised pilot wins most going-first games, and Witch and Headhunt keep it in going-second games."
+      ],
+      "loc": [
+        "Top 8 regular",
+        "Few local decks can play through a full D/D/D board."
+      ],
+      "roles": {
+        "starters": [
+          "Dark Contract with the Gate",
+          "D/D Savant Kepler",
+          "D/D Savant Copernicus",
+          "D/D/D Zero Doom Queen Machinex",
+          "One for One"
+        ],
+        "pieces": [
+          "D/D Count Surveyor",
+          "D/D Savant Thomas",
+          "D/D Savant Newton",
+          "D/D Gryphon",
+          "D/D Defense Soldier",
+          "D/D Lance Soldier",
+          "D/D Swirl Slime",
+          "D/D Scale Surveyor",
+          "D/D Necro Slime",
+          "Go! - D/D/D Divine Zero King Rage",
+          "D/D/D Oblivion King Abyss Ragnarok",
+          "D/D/D Supreme King Kaiser",
+          "Foolish Burial",
+          "Dark Contract with the Zero King",
+          "Dark Contract with the Swamp King"
+        ],
+        "interaction": [
+          "Ash Blossom & Joyous Spring",
+          "Infinite Impermanence",
+          "D/D/D Headhunt",
+          "Dark Contract with the Witch"
+        ],
+        "breakers": [
+          "D/D/D Supreme King Kaiser"
+        ]
+      },
+      "anchorNotes": {
+        "g2": "Kept at 7.0 from the Dec 2 rating: the hand test counts only Supreme King Kaiser as a breaker, but Dark Contract with the Witch, D/D/D Headhunt and Machinex also destroy or steal cards going second."
+      }
+    },
+    "odd-eyes-z-arc": {
+      "cons": 8.0,
+      "ceil": 8.5,
+      "floor": 7.0,
+      "g1": 7.5,
+      "g2": 7.5,
+      "res": 7.5,
+      "int": 8.0,
+      "meta": 5.0,
+      "diff": 8,
+      "verdict": "A Pendulum combo deck built on Odd-Eyes and the Magicians, with the Four Heavenly Dragons and the Supreme King cards turning a Pendulum Summon into Fusion, Synchro and Xyz Dragons.",
+      "edge": "17 one-card starters (94.3% to open one), searches from Odd-Eyes Pendulum Dragon, Four Heavenly Dragons, Astrograph Sorcerer and Spiral Flame Strike, and Pendulum Monsters that return to the Extra Deck so the deck can summon them again next turn.",
+      "risk": "Only Dark Ruler No More counts as a board breaker in the hand test, so going second it needs Spiral Flame Strike, Black Fang Magician or the Four Heavenly Dragons lines to land after its Pendulum Summon, and Ash Blossom on an early search shortens the combo.",
+      "nat": [
+        "Unlikely to top cut",
+        "Strong Dragons, but its end board is softer than current Tier 1 decks."
+      ],
+      "reg": [
+        "Top 64 possible",
+        "Consistent and resilient, with enough removal from its Dragons to win rounds."
+      ],
+      "loc": [
+        "Top 8 regular",
+        "Consistent openings and repeat Pendulum Summons make it a strong locals deck."
+      ],
+      "roles": {
+        "starters": [
+          "Odd-Eyes Pendulum Dragon, Four Heavenly Dragons",
+          "Astrograph Sorcerer, the Starfrost Magician",
+          "Performapal Skullcrobat Joker",
+          "Pendulum Call",
+          "Spiral Flame Strike",
+          "Supreme King Dragon Darkwurm",
+          "Odd-Eyes Revolution Dragon"
+        ],
+        "pieces": [
+          "Odd-Eyes Arc Pendulum Dragon",
+          "Horoscope Sorcerer, the Stargazer Magician",
+          "Oafdragon Magician",
+          "Black Fang Magician",
+          "Harmonizing Magician",
+          "Supreme King Gate Zero",
+          "Duelist Alliance",
+          "Sky Iris",
+          "Odd-Eyes Fusion",
+          "Soul of the Supreme King"
+        ],
+        "interaction": [
+          "Ghost Ogre & Snow Rabbit",
+          "Effect Veiler",
+          "Infinite Impermanence",
+          "Dark Ruler No More"
+        ],
+        "breakers": [
+          "Dark Ruler No More"
+        ]
+      },
+      "anchorNotes": {
+        "g1": "Kept at 7.5 from the Dec 11 rating: the hand test counts each searcher as a full start, but most lines need a second Pendulum piece before the deck can Pendulum Summon.",
+        "g2": "Kept at 7.5 from the Dec 11 rating: the hand test counts only Dark Ruler No More as a breaker, but Spiral Flame Strike, Black Fang Magician and the Four Heavenly Dragons Extra Deck also remove cards going second."
+      }
+    }
+  }
+}
