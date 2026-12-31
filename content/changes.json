@@ -19,7 +19,7 @@
  "assessment": [
   "January is a four-deck update: Kashtira Maliss, Horus Mitsurugi, Primite Blue-Eyes and 8 Axis. The other 17 decks carry over from the December edition as they were, and no Extra Deck changes.",
   "Three of the four had the same gap: a strong going-first board but only two board breakers for going second. Kashtira Maliss, Horus Mitsurugi and Primite Blue-Eyes each add two Evenly Matched, which takes them from two breakers to four. All three cut Droll & Lock Bird. Maliss also cuts a Ghost Ogre, Primite its only Ghost Ogre, and Horus Mitsurugi Great Purification.",
-  "8 Axis had the opposite problem: excellent going second, the weakest going first in the collection. A third Walls of the Imperial Tomb and a third Kashtira Fenrir replace Allure of Darkness and one Alpha, the Master of Beasts, taking it from 10 to 12 starters."
+  "8 Axis had the opposite problem: excellent going second, the weakest going first in the collection. Terraforming and Set Rotation replace Allure of Darkness and one Alpha, the Master of Beasts. Each finds Walls of the Imperial Tomb or Pressured Planet Wraitsoth, which takes it from 10 to 12 starters."
  ],
  "rankNote": "Both editions use the same scoring model and the same written ratings, so these changes come from the lists alone.",
  "watch": "What to watch: a strong going-second hand (a play, a breaker and two or more interaction cards) now shows up in 41.7% of Maliss hands, 40.4% of Horus hands and 40.5% of Primite hands, up from about 24% each. The price is going first, where Evenly Matched does nothing: opening a play plus interaction that works going first drops from 87.7% to 82.8% for Maliss, 86.0% to 80.2% for Horus and 80.7% to 72.9% for Primite. 8 Axis builds its full board through the opponent's hand traps 73.0% of the time, up from 64.3%.",
@@ -122,14 +122,14 @@
   },
   {
    "slug": "8-axis",
-   "summary": "A third Walls of the Imperial Tomb and a third Kashtira Fenrir replace Allure of Darkness and one Alpha. Starters go from 10 to 12 (78.3% to 85.1% to open one); the ten board breakers stay.",
+   "summary": "Terraforming and Set Rotation replace Allure of Darkness and one Alpha. Both turn into Walls of the Imperial Tomb or Wraitsoth, so starters go from 10 to 12 (78.3% to 85.1% to open one); the ten board breakers stay.",
    "in": [
     [
-     "Walls of the Imperial Tomb",
+     "Terraforming",
      1
     ],
     [
-     "Kashtira Fenrir",
+     "Set Rotation",
      1
     ]
    ],

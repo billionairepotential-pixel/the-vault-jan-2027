@@ -3716,7 +3716,7 @@
     "t": "Effect"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Kashtira Fenrir",
     "t": "Effect"
    },
@@ -3763,9 +3763,19 @@
     "t": "Normal Spell"
    },
    {
-    "q": 3,
+    "q": 2,
     "n": "Walls of the Imperial Tomb",
     "t": "Field Spell"
+   },
+   {
+    "q": 1,
+    "n": "Set Rotation",
+    "t": "Quick-Play Spell"
+   },
+   {
+    "q": 1,
+    "n": "Terraforming",
+    "t": "Normal Spell"
    }
   ],
   "traps": [],
